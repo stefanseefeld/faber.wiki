@@ -35,7 +35,9 @@ An action is something that is performed in order to (re-)generate a 'target'.
 
   ```python
   def link_with_logging(target, source):
+    # this is just an ordinary Python function taking a 'target' and a 'source' argument
     print('before linking', target, source)
+    # call the previously defined 'link' action explicitly
     link(target, source)
     print('after linking')
 
