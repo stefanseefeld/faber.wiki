@@ -17,6 +17,9 @@ An action is something that is performed in order to (re-)generate a 'target'.
 * define some actions
 
   ```python
+  # note that command strings refer to 'arguments' using built-in
+  # variable names $(1), $(2), etc.. $(<) and $(>) are synonyms 
+  # for $(1) and $(2) respectively, which represent 'target' and 'source'
   compile = action('c++.compile', 'c++ -c -o $(<) $(>)')
   link = action('c++.link', 'c++ -o $(<) $(>)')
   ```
