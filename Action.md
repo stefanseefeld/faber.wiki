@@ -1,0 +1,45 @@
+An action is something that is performed in order to (re-)generate a 'target'.
+
+* Actions may use...
+  - command strings (executed in some platform-specific shell)
+  - python callables
+
+* Actions may be 
+  - bound to rules (and be invoked whenever a given target needs
+    to be built)
+  - called explicitly ('imperatively'), thus allowing composition of actions.
+
+* Actions have names
+* Actions may not be implemented (more on this in the context of 'tools')
+
+## Examples
+
+* define some actions
+
+  ```python
+  compile = action('c++.compile', 'c++ -c -o $(<) $(>)')
+  link = action('c++.link', 'c++ -o $(<) $(>)')
+  ```
+* define rules to compile and link C++ code
+
+  ```python
+  class obj(rule):
+    action = compile
+  ```
+* this demonstrates how to compound actions
+
+  ```python
+  def link_with_logging(target, source):
+    print('before linking', target, source)
+    link(target, source)
+    print('after linking')
+
+  class exe(rule):
+    action = action('link_with_logging', link_with_logging)
+  ```
+* bind target to source using the above rule
+
+  ```python
+  obj('hello.o', source='hello.cpp')
+  exe('hello', source='hello.o')
+  ```
