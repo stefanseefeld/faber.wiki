@@ -1,6 +1,6 @@
 * **action**: something that is performed in order to (re-)generate a 'target'. [[More...|Action]]
 * **build**: a single execution of a build process, to update one or more 'targets'
-* **build variant**: a parametrization of a 'build' based on globally selected parameters (e.g. choice of toolchain)
+* **build variant**: a parametrization of a 'build' based on globally selected parameters (e.g. choice of tools, feature sets, etc.)
 * **feature**: something by which individual rules as well as entire builds may be parametrized.
 * **recipe**: a recipe expresses how a target is generated.
 * **rule**: a rule describes when a target must be generated.
