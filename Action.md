@@ -10,7 +10,7 @@ An action is something that is performed in order to (re-)generate a 'target'.
   - called explicitly ('imperatively'), thus allowing composition of actions.
 
 * Actions have names
-* Actions may not be implemented (more on this in the context of 'tools')
+* Actions may not be implemented (more on this in the context of [tools|Tool])
 
 ## Examples
 
