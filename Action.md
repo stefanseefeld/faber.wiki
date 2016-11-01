@@ -29,7 +29,7 @@ An action is something that is performed in order to (re-)generate a 'target'.
 
   ```python
   class obj(rule):
-    action = compile
+    recipe = compile
   ```
 * this demonstrates how to compound actions
 
@@ -43,7 +43,7 @@ An action is something that is performed in order to (re-)generate a 'target'.
     print('after linking')
 
   class exe(rule):
-    action = action('link_with_logging', link_with_logging)
+    recipe = action('link_with_logging', link_with_logging)
   ```
 * bind target to source using the above rule
 
