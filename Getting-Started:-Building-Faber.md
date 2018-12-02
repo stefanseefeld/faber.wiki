@@ -11,6 +11,10 @@ Starting with Python 3.6 Faber uses a new scheduler entirely written in Python. 
 
 ---
 
+# Testing
+
+The Faber test suite can be performed using `py.test tests`. Make sure to set PYTHONPATH appropriately so the Faber modules are properly found.
+
 # Installing
 
 Install Faber using `<python> setup.py install` (use `--help` to see possible options to fine-tune the process, including setting the install prefix). If you choose a non-default installation prefix, make sure to have your PYTHONPATH adjusted appropriately for `faber` to find its modules.
