@@ -1,4 +1,4 @@
-**Welcome to the boost.build wiki!**
+**Welcome to the Faber wiki!**
 ## Summary
 
-This repository is a clone of https://github.com/boostorg/build/, with the goal to produce a prototype of the next generation build system. While hopefully this will result in working code, the intent is **not** to fork Boost.Build, but rather to experiment and inform the future development of the upstream project.
+This wiki is intended to complement the [Faber documentation](http://stefanseefeld.github.io/faber/doc/html/index.html) with instructions to build and contribute to Faber.
